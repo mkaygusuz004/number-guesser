@@ -1,4 +1,7 @@
 """
+(c) Murat Kaygusuz, MD, FAAP
+Pediatrician
+
 Number Guessing Game - Computer Guesses Your Number
 
 The computer will try to guess your random number between 0 and 99
